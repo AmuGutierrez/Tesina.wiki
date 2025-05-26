@@ -1,6 +1,6 @@
-Ficha de Incripciones PRoA 2026
+## Ficha de Incripciones PRoA 2026
 
-Integrantes
+# Integrantes
 -Sofia Lugani 
 -Amulen Gutierrez
 
